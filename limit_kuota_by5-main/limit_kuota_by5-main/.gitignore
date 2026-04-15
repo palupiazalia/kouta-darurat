@@ -1,0 +1,29 @@
+# Misc
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+build/
+doc/api/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Android
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Others
+.env*
